@@ -12,7 +12,7 @@
   <author>Francisco Martín Rico</author>
   <maintainer email="nokov-mocap@nokov.com">Francisco Martín Rico</maintainer>
 
-  <license>Apache 2.0</license>
+  <license>BSD</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 
@@ -33,7 +33,6 @@
   <exec_depend>std_msgs</exec_depend>
   <exec_depend>tf2</exec_depend>
   <exec_depend>tf2_msgs</exec_depend>
-  <exec_depend>geometry_msgs</exec_depend>
   <exec_depend>mocap4r2_msgs</exec_depend>
   <exec_depend>mocap4r2_control</exec_depend>
   <exec_depend>mocap4r2_control_msgs</exec_depend>
